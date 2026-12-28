@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 215｜Grayscale Axonometric with Ochre Accent: rebuilds a photo's subject as a small, precise axonometric diagram vignette — three to five key parts organised through axonometric projection, sections and layering, with people, animals, plants or objects also drawn as diagrammatic specimens — in white, light and mid grey with darker profile lines on the key edges, faint thin lines for any surroundings, about ninety percent white and pale cool grey, and a single ochre or warm-orange accent on a figure or focal point, plus a few slim architectural-publication captions in open white space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-215 or asks for minimal architectural axonometric, grayscale diagram illustration with one warm accent from a photo.",
-  "short_description": "灰阶赭黄极简轴测：把照片主体画成一枚白灰轴测图解小品，只点一处赭黄",
+  "short_description": "浮空灰白块·轴测图解·设计课讲义：把照片主体画成一枚白灰轴测图解小品，只点一处赭黄",
   "zh-CN": {
-    "name": "灰阶赭黄极简轴测",
+    "name": "浮空灰白块·轴测图解·设计课讲义",
+    "old_name": "灰阶赭黄极简轴测",
+    "open": "连游鱼和猫咪都能被它切成建筑模型，用上灰白细线和标注，就搭出了一座浮空的小台子。",
+    "points": [
+      {
+        "title": "鱼群成了水景模型",
+        "text": "水下鱼群那张切出了方正的沙床和水面，右下角的标尺旁，还站着一个赭黄小人的剪影。标尺按米算，小人往那儿一摆，自然水域就成了水景工程模型。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "方台外游着一条小鱼",
+        "text": "池中佛像那张，自然小岛被切成了边角笔直的方土块。可左侧框外的水纹里，偏偏游着一条橘黄小鱼。这点出格把方块的呆板破开了，这块土还是活着的池塘一角。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "画面显得清爽，靠的是颜色分工。先拿白底和浅灰线稿托底，用高明度单色灰阶把结构交代出来，再把一丁点抢眼的赭黄点在灯火、标尺小人或者落日这些关键的小地方。你要写提示词，就把灰阶底色和暖色落点分开写清楚。",
+    "trick_prompt": "极简建筑轴测图解，主体切块悬于浅白底上；高明度单色灰阶分层次，深细线勾轮廓，浅灰细线作背景与标注，唯一赭黄点缀核心小元素。",
+    "when": "照片里有空间层次的时候用：海边灯塔、池塘雕塑、水底鱼群，或者车旁的宠物。",
     "tagline": "把照片主体画成一枚白灰色的精密轴测图解小品，只点一处赭黄。",
     "look": "照片主体被转成一枚精密的轴测图解小品：只留三到五个关键部分，用轴测、剖切和层级关系重新组织；即使是人、动物或器物，也画成立体图解标本。白、浅灰、中灰分出层次，较深的轮廓线勾出外形、剖切边和结构转折，周围环境只剩极浅极细的几笔。约九成画面是白和极浅冷灰，只在一个小人、尺度参照或最关键的点上用赭黄或暖橙。留白里放少量细瘦、建筑出版物式的标题或注释。",
     "traits": ["极简轴测", "剖切图解", "灰阶层级", "单一赭黄点色", "大面积留白"],
