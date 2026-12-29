@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 215｜Grayscale Axonometric with Ochre Accent: rebuilds a photo's subject as a small, precise axonometric diagram vignette — three to five key parts organised through axonometric projection, sections and layering, with people, animals, plants or objects also drawn as diagrammatic specimens — in white, light and mid grey with darker profile lines on the key edges, faint thin lines for any surroundings, about ninety percent white and pale cool grey, and a single ochre or warm-orange accent on a figure or focal point, plus a few slim architectural-publication captions in open white space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-215 or asks for minimal architectural axonometric, grayscale diagram illustration with one warm accent from a photo.",
+  "skill_description": "XXD Panel 215｜Floating Grey Blocks · Axonometric Diagram · Design Handout: rebuilds a photo's subject as a small, precise axonometric diagram vignette — three to five key parts organised through axonometric projection, sections and layering, with people, animals, plants or objects also drawn as diagrammatic specimens — in white, light and mid grey with darker profile lines on the key edges, faint thin lines for any surroundings, about ninety percent white and pale cool grey, and a single ochre or warm-orange accent on a figure or focal point, plus a few slim architectural-publication captions in open white space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-215 or asks for minimal architectural axonometric, grayscale diagram illustration with one warm accent from a photo. Formerly Grayscale Axonometric with Ochre Accent.",
   "short_description": "浮空灰白块·轴测图解·设计课讲义：把照片主体画成一枚白灰轴测图解小品，只点一处赭黄",
   "zh-CN": {
     "name": "浮空灰白块·轴测图解·设计课讲义",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Grayscale Axonometric with Ochre Accent",
+    "name": "Floating Grey Blocks · Axonometric Diagram · Design Handout",
+    "old_name": "Grayscale Axonometric with Ochre Accent",
+    "open": "It can turn even swimming fish and cats into architectural models. Add fine grey lines and labels, and a little floating platform takes shape.",
+    "points": [
+      {
+        "title": "Fish become a waterscape model",
+        "text": "The underwater fish image is cut into a neat square block of sandy bed and water. Beside the scale at the lower right stands a small ochre figure. With the scale marked in metres and the little figure beside it, a natural body of water reads as a waterscape engineering model.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "A little fish swims beyond the square platform",
+        "text": "In the pond Buddha image, a natural island is cut into a square block of earth with crisp, straight edges. Yet in the ripples outside the frame on the left, a little orange fish swims by. That small break from the rules loosens up the block and keeps this piece of earth feeling like a living corner of a pond.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "The clean look comes from giving the colours separate jobs. Start with a white ground and light grey linework, then use a high-key monochrome grey palette to explain the structure. Add just a touch of ochre yellow to a few key details, such as a warm light, a tiny figure beside a scale, or a sunset. In your prompt, describe the grey-scale base and the warm-colour accents separately.",
+    "trick_prompt": "Minimal architectural axonometric diagram, main forms cut into blocks and suspended above a pale white ground; layered high-value monochrome greys, fine dark lines for contours, fine light grey lines for the background and labels, a single ochre-yellow accent on one key small element.",
+    "when": "Use this when a photo has layers of space: a seaside lighthouse, a pond sculpture, a school of fish underwater, or a pet beside a car.",
     "tagline": "Draws the subject of a photo as a small, precise white-and-grey axonometric diagram with one ochre accent.",
     "look": "Your subject becomes a small, precise axonometric diagram: only three to five key parts are kept and reorganised through axonometric projection, cut-away sections and layering, and even a person, animal or object is drawn as a three-dimensional diagram specimen. White, light grey and mid grey set the hierarchy, darker outlines trace the silhouette, section edges and structural turns, and the surroundings shrink to a few very faint, thin lines. About ninety percent of the page is white and pale cool grey, with ochre or warm orange used only on a small figure, a scale reference or the single most important point. A few slim captions in the style of an architecture book sit in the empty space.",
     "traits": ["Minimal axonometric", "Cut-away diagram", "Grayscale hierarchy", "Single ochre accent", "Wide white space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "黄土色を添えた灰階軸測図",
-    "tagline": "写真の主役を、黄土色を一点だけ添えた白と灰の精密な軸測図の小品にします。",
+    "name": "浮遊する灰白の塊・軸測図解・デザイン講義ノート",
+    "old_name": "黄土色を添えた灰階軸測図",
+    "open": "魚の群れも猫も、建築模型のように切り出せます。灰白の細線と注記を添えれば、空中に小さな台がひとつ浮かび上がります。",
+    "points": [
+      {
+        "title": "魚群の水景模型",
+        "text": "水中の魚群の絵では、砂底と水面が四角く切り出されています。右下のスケールのそばには、黄土色の小さな人のシルエットも立っています。目盛りはメートル表記です。人影を添えることで、自然の水辺が水景の設計模型に見えてきます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "四角い台の外を泳ぐ小魚",
+        "text": "池の仏像の絵では、自然の小島が、角が直線的な四角い土のブロックに切り出されています。ところが左側、枠の外にある水紋には、オレンジ色の小魚が1匹泳いでいます。この少しはみ出した配置が、四角い塊の無機質な印象をやわらげます。この土の塊が、生きた池の一角だと伝わります。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "すっきり見える理由は、色の役割分担です。まず白い地と薄灰色の線画で土台をつくり、明度の高いグレースケールで構造を見せます。そこへ灯りやスケール脇の人、夕日のような要所だけ、ほんの少し目を引く黄土色を置きます。プロンプトを書くときは、グレースケールのベース色と暖色のポイントを分けて書きます。",
+    "trick_prompt": "ミニマルな建築軸測図解、主題をブロック状に切り出し、白に近い淡い地に浮かべる。明るいグレースケールで階層をつけ、濃い細線で輪郭を描き、薄灰色の細線で背景と注記を表す。唯一の黄土色のアクセントを重要な小要素に置く。",
+    "when": "写真に空間の奥行きがあるときに使います。海辺の灯台、池の彫像、水中の魚群、車のそばにいるペットなどです。",
+    "tagline": "写真の主役を白灰色の精密な軸測図解に描き、1か所だけ黄土色を添えます。",
     "look": "主役を小さく精密な軸測図解にします。要になる部分を三〜五つだけ残し、軸測投影、断面、階層の関係で組み直します。人や動物、道具でも、立体的な図解標本として描きます。白、薄い灰、中間の灰で階層をつくり、濃い輪郭線で外形、断面の縁、構造の折れ目を示し、周囲の環境はごく淡く細い数本の線だけになります。画面の約九割は白とごく淡い寒色の灰で、黄土色や暖かいオレンジは小さな人物、スケールの目安、最も大事な一点にだけ使います。余白には建築書のような細身の見出しや注記が少し入ります。",
-    "traits": ["ミニマルな軸測図", "断面図解", "灰階の階層", "黄土色ひとつ", "広い余白"],
+    "traits": ["ミニマルな軸測表現", "断面図解", "グレースケールの階層", "黄土色の一点使い", "広い余白"],
     "good": [
       "構造がはっきりした建物や空間：家、階段室、橋、東屋",
       "組み立てが明快な物：椅子、自転車、カメラ、デスクランプ",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "황토색 강조가 있는 회색조 축측도",
-    "tagline": "사진의 주인공을 황토색 하나만 더한 흰색과 회색의 정밀한 축측 도해 소품으로 그립니다.",
+    "name": "떠 있는 회백색 블록 · 아이소메트릭 도해 · 설계 수업 자료",
+    "old_name": "황토색 강조가 있는 회색조 축측도",
+    "open": "헤엄치는 물고기와 고양이도 건축 모형으로 잘라 낼 수 있어요. 회백색 가는 선과 표기를 더하면 공중에 뜬 작은 받침대가 만들어져요.",
+    "points": [
+      {
+        "title": "물고기 떼가 담긴 수경 모형",
+        "text": "물속 물고기 떼 그림은 모래 바닥과 수면을 네모난 공간 안에 담아냈어요. 오른쪽 아래 축척 눈금 옆에는 황토빛 작은 사람 실루엣도 서 있어요. 눈금은 미터 단위예요. 거기에 사람을 세워 두니 자연 그대로의 물속 풍경이 수경 모형처럼 보여요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "네모 받침대 밖의 작은 물고기",
+        "text": "연못의 불상 그림에서는 자연의 작은 섬을 모서리가 반듯한 네모난 흙덩이로 잘라 냈어요. 그런데 왼쪽 프레임 바깥쪽 물속에는 주황빛 작은 물고기 한 마리가 헤엄쳐요. 이 경계를 벗어난 요소가 네모 덩어리의 딱딱함을 깨고, 이 흙덩이가 살아 있는 연못 한 귀퉁이라는 걸 보여 줘요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "화면이 산뜻해 보이는 건 색의 역할을 나눴기 때문이에요. 먼저 흰 바탕과 옅은 회색 선화로 받쳐요. 밝은 단색 회색조로 구조를 보여 준 다음, 눈에 띄는 황토색을 등불, 눈금 옆 사람, 노을 같은 중요한 작은 부분에만 살짝 얹어요. 프롬프트를 쓸 때는 회색조 바탕과 따뜻한 색 포인트를 따로 적어 주세요.",
+    "trick_prompt": "미니멀한 건축 아이소메트릭 도해, 주된 덩어리가 옅은 흰 바탕 위에 떠 있음; 밝은 단색 회색조로 층위를 나누고, 짙고 가는 선으로 윤곽을 그리고, 옅은 회색 선으로 배경과 표기를 나타내며, 눈에 띄어야 할 작은 요소 하나에만 황토빛 포인트를 줌.",
+    "when": "원본 사진에 공간의 층위가 있을 때 써요. 바닷가 등대, 연못 조각상, 물속 물고기 떼, 또는 차 옆의 반려동물에 잘 맞아요.",
+    "tagline": "사진 속 대상을 흰색과 회색의 정밀하고 작은 아이소메트릭 도해로 바꾸고, 황토색 포인트를 한 곳만 더해요.",
     "look": "주인공을 작고 정밀한 축측 도해로 바꿉니다. 핵심 부분을 세 개에서 다섯 개만 남겨 축측 투영, 단면, 층위 관계로 다시 짜고, 사람이나 동물, 물건도 입체 도해 표본처럼 그립니다. 흰색, 연회색, 중간 회색으로 위계를 세우고, 진한 윤곽선이 외형과 단면 경계, 구조가 꺾이는 곳을 짚으며, 주변 환경은 아주 옅고 가는 몇 줄만 남습니다. 화면의 약 90%는 흰색과 아주 옅은 차가운 회색이고, 황토색이나 따뜻한 주황은 작은 인물, 크기 기준, 가장 중요한 한 곳에만 씁니다. 여백에는 건축 출판물 같은 가는 제목이나 주석이 조금 들어갑니다.",
-    "traits": ["미니멀 축측도", "단면 도해", "회색조 위계", "황토색 포인트 하나", "넓은 여백"],
+    "traits": ["미니멀 아이소메트릭 투영", "단면 도해", "회색조 단계", "단일 황토색 포인트", "넓은 여백"],
     "good": [
       "구조가 뚜렷한 건물과 공간: 집, 계단실, 다리, 정자",
       "짜임새가 분명한 물건: 의자, 자전거, 카메라, 스탠드",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسم محوري رمادي بلمسة مغرة",
-    "tagline": "يرسم العنصر الرئيسي في الصورة مخططاً محورياً دقيقاً صغيراً بالأبيض والرمادي مع لمسة مغرة واحدة.",
+    "name": "كتل رمادية عائمة · إسقاط متساوي القياس · ملزمة درس تصميم",
+    "old_name": "رسم محوري رمادي بلمسة مغرة",
+    "open": "حتى الأسماك السابحة والقطط يمكن تحويلها إلى نماذج معمارية. ومع خطوط رمادية وبيضاء رفيعة وتسميات، تتكوّن منصة صغيرة معلّقة في الهواء.",
+    "points": [
+      {
+        "title": "يتحول سرب السمك إلى نموذج مائي",
+        "text": "في صورة الأسماك تحت الماء، قُطّع المشهد إلى قاع رملي مستطيل وسطح ماء. وبجوار مقياس الرسم في الزاوية اليمنى السفلية، تقف صورة ظلية صغيرة لشخص بلون المغرة. المقياس بالأمتار؛ وما إن يوضع الشخص هناك حتى يبدو المسطح المائي الطبيعي نموذجاً هندسياً لمنظر مائي.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "سمكة صغيرة تسبح خارج المنصة",
+        "text": "في صورة تمثال بوذا وسط البركة، قُطّعت الجزيرة الطبيعية إلى كتلة ترابية مربعة ذات زوايا مستقيمة. لكن في تموجات الماء خارج الإطار على اليسار، تسبح سمكة صغيرة برتقالية مائلة إلى الأصفر. هذه اللمسة الخارجة عن المألوف تكسر جمود الكتلة، وتُبقي هذه البقعة الترابية ركناً حياً من البركة.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "يأتي صفاء الصورة من توزيع الألوان. ابدأ بخلفية بيضاء وخطوط رمادية فاتحة، ثم استخدم درجات رمادية أحادية عالية السطوع لتوضيح البنية، وأضف لمسة صغيرة من لون المغرة إلى التفاصيل البارزة مثل ضوء المصباح أو الشخص الصغير بجوار مقياس الرسم أو غروب الشمس. عند كتابة الموجّه، اذكر درجات الرمادي في الخلفية ونقاط اللون الدافئ كلّاً على حدة.",
+    "trick_prompt": "رسم معماري توضيحي بإسقاط متساوي القياس بسيط، عناصر رئيسية مقطعة إلى كتل ومعلّقة فوق خلفية بيضاء؛ درجات رمادية أحادية عالية السطوع بطبقات واضحة، خطوط داكنة رفيعة لتحديد الحواف، وخطوط رمادية فاتحة للخلفية والتسميات، ولمسة وحيدة بلون المغرة على عنصر صغير أساسي.",
+    "when": "يصلح حين تتضمن الصورة طبقات مكانية: منارة على الساحل، أو تمثال في بركة، أو سرب أسماك تحت الماء، أو حيوان أليف بجوار سيارة.",
+    "tagline": "يحوّل موضوع الصورة إلى رسم توضيحي صغير ودقيق بإسقاط متساوي القياس، بدرجات الأبيض والرمادي ولمسة واحدة بلون المغرة.",
     "look": "يتحول العنصر الرئيسي إلى مخطط محوري (أكسونومتري) صغير ودقيق: لا يبقى إلا ثلاثة إلى خمسة أجزاء أساسية يُعاد تنظيمها بالإسقاط المحوري والمقاطع والطبقات، وحتى الشخص أو الحيوان أو الأداة يُرسم نموذجاً تخطيطياً مجسّماً. يحدد الأبيض والرمادي الفاتح والمتوسط تراتب العناصر، وترسم خطوط أغمق الحدود الخارجية وحواف المقاطع ومنعطفات البنية، ولا يبقى من المحيط إلا خطوط قليلة باهتة رفيعة. نحو تسعين في المئة من الصفحة أبيض ورمادي بارد فاتح جداً، ولا يُستخدم لون المغرة أو البرتقالي الدافئ إلا على شخص صغير أو مرجع للمقياس أو أهم نقطة. وتظهر في الفراغ عناوين أو تعليقات قليلة رفيعة بأسلوب كتب العمارة.",
-    "traits": ["رسم محوري بسيط", "مخطط بالمقاطع", "تراتب رمادي", "لمسة مغرة واحدة", "فراغ أبيض واسع"],
+    "traits": ["إسقاط متساوي القياس مبسّط", "رسم توضيحي مقطعي", "تدرّج رمادي", "لمسة واحدة بلون المغرة", "مساحة بيضاء واسعة"],
     "good": [
       "مبانٍ وفضاءات واضحة البنية: بيت، بيت درج، جسر، جوسق",
       "أشياء واضحة التركيب: كرسي، دراجة، كاميرا، مصباح مكتب",

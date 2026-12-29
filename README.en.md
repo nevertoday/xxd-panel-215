@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 215｜Grayscale Axonometric with Ochre Accent
+# XXD Panel 215｜Floating Grey Blocks · Axonometric Diagram · Design Handout
 
 **Draws the subject of a photo as a small, precise white-and-grey axonometric diagram with one ochre accent.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It can turn even swimming fish and cats into architectural models. Add fine grey lines and labels, and a little floating platform takes shape.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Fish become a waterscape model"><br><strong>Fish become a waterscape model</strong><br>The underwater fish image is cut into a neat square block of sandy bed and water. Beside the scale at the lower right stands a small ochre figure. With the scale marked in metres and the little figure beside it, a natural body of water reads as a waterscape engineering model.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A little fish swims beyond the square platform"><br><strong>A little fish swims beyond the square platform</strong><br>In the pond Buddha image, a natural island is cut into a square block of earth with crisp, straight edges. Yet in the ripples outside the frame on the left, a little orange fish swims by. That small break from the rules loosens up the block and keeps this piece of earth feeling like a living corner of a pond.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The clean look comes from giving the colours separate jobs. Start with a white ground and light grey linework, then use a high-key monochrome grey palette to explain the structure. Add just a touch of ochre yellow to a few key details, such as a warm light, a tiny figure beside a scale, or a sunset. In your prompt, describe the grey-scale base and the warm-colour accents separately.
+
+Copy this line:
+
+> Minimal architectural axonometric diagram, main forms cut into blocks and suspended above a pale white ground; layered high-value monochrome greys, fine dark lines for contours, fine light grey lines for the background and labels, a single ochre-yellow accent on one key small element.
+
+**When to use it:** Use this when a photo has layers of space: a seaside lighthouse, a pond sculpture, a school of fish underwater, or a pet beside a car.
+
+**Formerly:** Grayscale Axonometric with Ochre Accent<br>**Keywords:** Minimal axonometric · Cut-away diagram · Grayscale hierarchy · Single ochre accent · Wide white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 215 prompt.
 
-- **What it looks like:** Your subject becomes a small, precise axonometric diagram: only three to five key parts are kept and reorganised through axonometric projection, cut-away sections and layering, and even a person, animal or object is drawn as a three-dimensional diagram specimen. White, light grey and mid grey set the hierarchy, darker outlines trace the silhouette, section edges and structural turns, and the surroundings shrink to a few very faint, thin lines. About ninety percent of the page is white and pale cool grey, with ochre or warm orange used only on a small figure, a scale reference or the single most important point. A few slim captions in the style of an architecture book sit in the empty space.
-- **Keywords:** Minimal axonometric · Cut-away diagram · Grayscale hierarchy · Single ochre accent · Wide white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
